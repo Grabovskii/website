@@ -1,20 +1,24 @@
+<img src="./Pic%20DmytroVoloshyn.jpg" align="right" width="150" alt="Dmytro Voloshyn">
+
 I'm a senior researcher (postdoc) at Institute for Basic Science (IBS), Center for Geometry and Physics (CGP) (Pohang, South Korea) [link](https://cgp.ibs.re.kr/)
 
 I finished my Ph.D. at University of Notre Dame under the supervision of Michael Gekhtman in 2022.
 
-My current research interests lie in the field of cluster algebras and Poisson geometry (in particular, the Gekhtman--Shapiro--Vainshtein conjecture). I'm also interested in related problems in mathematical physics, integrable systems, representation theory, quantum groups etc. 
+My research interests lie at the intersection of cluster algebras and Poisson geometry, as well as in related fields.
 
 e-mail: dvoloshy at ibs.re.kr
 
 other names: Dmytro Voloshyn, Dima Voloshyn
 
-# Papers
+<br clear="all">
+
+## Publications
 1. Multiple generalized cluster structures on $D(\mathrm{GL}_n)$. *Forum of Mathematics, Sigma* **11** (2023), e46. [doi:10.1017/fms.2023.44](https://doi.org/10.1017/fms.2023.44) [arXiv:2111.01771](https://arxiv.org/abs/2111.01771)
 2. Starfish lemma via birational quasi-isomorphisms. *Journal of Pure and Applied Algebra* **229** (2025), no. 12, 108127. [doi:10.1016/j.jpaa.2025.108127](https://doi.org/10.1016/j.jpaa.2025.108127) [arXiv:2311.00404](https://arxiv.org/abs/2311.00404)
-3. Generalized cluster structures related to Poisson duals of $\mathrm{SL}_n$ (with Michael Gekhtman) (2023) (to appear in *Memoirs of European Mathematical Society*) [arXiv:2312.04859](https://arxiv.org/abs/2312.04859)
+3. Generalized cluster structures related to Poisson duals of $\mathrm{SL}_n$ (with Michael Gekhtman) (2023) (to appear in *Memoirs of the European Mathematical Society*) [arXiv:2312.04859](https://arxiv.org/abs/2312.04859)
 4. Multiple rational normal forms in Lie theory. *Journal of Algebra* **691** (2026), 453--487. [doi:10.1016/j.jalgebra.2025.11.019](https://doi.org/10.1016/j.jalgebra.2025.11.019) [arXiv:2506.01530](http://arxiv.org/abs/2506.01530)
 
-# Preprints
+## Preprints
 5. Belavin--Drinfeld bivectors and Poisson deformations (with Zihang Liu), Preprint (2026). [arXiv:2611.21263](https://doi.org/10.48550/arXiv.2611.21263)
    
 # Videos & Notes
